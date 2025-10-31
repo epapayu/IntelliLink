@@ -1,0 +1,5 @@
+{
+  "name": "LinkSavvy AI",
+  "description": "A smart web application to save and categorize web links. It automatically reads article content to generate concise summaries and relevant tags, helping you organize and recall information effortlessly.",
+  "requestFramePermissions": []
+}
